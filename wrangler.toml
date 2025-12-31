@@ -1,0 +1,8 @@
+# Wrangler configuration for Cloudflare Pages
+# This file is optional for deployment to Cloudflare Pages
+
+type = "javascript"
+main = "src/index.js"
+
+[env.production]
+name = "wellpit-chemicals"

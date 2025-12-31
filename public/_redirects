@@ -1,0 +1,4 @@
+# Cloudflare Pages redirect rules
+# This ensures proper SPA routing by redirecting all non-matching routes to index.html
+
+/*    /index.html   200
